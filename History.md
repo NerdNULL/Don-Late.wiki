@@ -54,3 +54,10 @@
 1. DB 접근 기술을 `Spring Data JPA` 로 선정
 2. DTO, Entity 클래스 생성
 3. Project Skeleton git upload 
+
+---
+
+### 2021.09.19 - backend 
+
+1. 데이터베이스 연관 관계 설정, Entity mapping, 데이터베이스 연동
+2. repository 확장
