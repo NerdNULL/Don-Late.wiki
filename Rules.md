@@ -27,3 +27,33 @@ Wiki : 1주마다 History에 한 내용 추가, Dont late에 대해 문서화
 ---
 
 # Back-end
+
+### Http method 규칙 
+- Get : 조회, pathVariable
+- Post : 생성, body 
+- Put : 수정, body
+- Delete : 삭제, pathVariable
+
+### Http Response 규칙
+- status 200 : 성공
+- status 400 : 요청 오류
+- status 500 : 서버 오류
+- data = error ? null : result value (free type)
+- message = error ? exception.getMessage() : "Success"
+
+### 주석 규칙
+- method 별로 간단하게 기능 설명
+```java
+/**
+*
+* Description
+*
+*/
+```
+
+### Error Handler
+- try catch 문 사용
+
+### Log
+- controller 단에서 error 발생시 return 하기 전에 log.error(e.getMessage(), e)
+- log.info() 는 현재 상태 설명, 디버그시 사용한 것들은 후에 삭제
