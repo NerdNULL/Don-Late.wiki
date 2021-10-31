@@ -61,3 +61,45 @@
 
 1. 데이터베이스 연관 관계 설정, Entity mapping, 데이터베이스 연동
 2. repository 확장
+
+---
+### 2021.10.31 - backend
+
+1. Entity/DTO 분리 및 변환(MapStruct)
+2. Log console & file setting
+3. 약속 생성, 상세조회 기능 구현
+4. Request Template, Response Template 
+  
+- Response : back to front template
+
+```java
+{
+    status : Type Integer,
+    data : Type Object,
+    message : Type String
+    
+    /*
+    * status
+    *  성공 : 200
+    *  실패 : 400(요청 오류), 500(서버 오류)
+    * data
+    *  결과 데이터
+    * message
+    *  성공 : success
+    *  실패 : 실패 원인
+    */
+}
+```
+
+
+- Request : front to back template
+    - isNotNull method
+        - 요청실패 시 오류 반환 (Response 에서 400 반환)
+    
+     
+5. Http method 규칙 설정
+6. 기능 주석 규칙 설정 
+
+
+
+
