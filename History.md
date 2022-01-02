@@ -113,7 +113,12 @@
 ### 2021.12.26 - backend
 1. logback version update 1.2.5 -> 1.2.9 (logback 취약점 조치)
 2. AWS EC2 Server 배포 (+ NginX 설정)
-
+---
+### 2022.1.2 - backend
+1. Database Document 작성완료
+2. Amazon S3 세팅완료
+3. userService Test Code 작성시작
+4. 쉘 스크립트 작성완료
 
 
 
