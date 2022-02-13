@@ -119,6 +119,11 @@
 2. Amazon S3 세팅완료
 3. userService Test Code 작성시작
 4. 쉘 스크립트 작성완료
-
+---
+### 2022.02.13 - backend
+1. 테스트코드 작성 완료
+2. API Documents 수정
+3. Server README 작성
+4. 최종 Release - 0.1.0 version
 
 
